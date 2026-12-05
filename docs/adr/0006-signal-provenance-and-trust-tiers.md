@@ -3,8 +3,10 @@ type: Architecture Decision Record
 title: "ADR-0006: 信号の出所を記録時に確定させ、信頼度を4段階に分ける"
 description: 学習と改善に使う信号を人間・環境・AI 判定・AI の文章の4段階に分け、AI だけの信号では学習が閉じないようにする。
 tags: [adr, evolution, memory, provenance, safety]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-05T01:35:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: design-session
     resource: このリポジトリで行った設計検討の Claude Code セッション（2026-12-05）

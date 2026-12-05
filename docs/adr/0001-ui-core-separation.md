@@ -3,8 +3,10 @@ type: Architecture Decision Record
 title: "ADR-0001: UI とコアを分離し、Julia のコアを常駐させる"
 description: エージェントのロジックを Julia の常駐プロセスに置き、UI は言語非依存のプロトコルでつながる差し替え可能なクライアントにする。
 tags: [adr, architecture, process-model]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-06T00:00:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: design-session
     resource: このリポジトリで行った設計検討の Claude Code セッション（2026-12-05）

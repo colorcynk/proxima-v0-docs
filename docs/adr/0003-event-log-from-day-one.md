@@ -3,8 +3,10 @@ type: Architecture Decision Record
 title: "ADR-0003: すべての実行を初日から追記専用のイベントとして記録する"
 description: 段階0の試作から、メッセージ・ツール呼び出し・検証結果・人間の判断を出所付きの追記専用イベントとして記録する。
 tags: [adr, observability, evolution]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-06T00:00:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: design-session
     resource: このリポジトリで行った設計検討の Claude Code セッション（2026-12-05）

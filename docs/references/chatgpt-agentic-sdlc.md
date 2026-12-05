@@ -3,8 +3,10 @@ type: Reference
 title: Agentic SDLC 改善案（ChatGPT との会話の要約）
 description: Anthropic の API の Rust 移行記事をもとに、Agentic SDLC の進化の方向性を ChatGPT と議論した会話の要点。
 tags: [reference, agentic-sdlc, evolution]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-05T01:35:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: chatgpt-share
     resource: https://chatgpt.com/share/6b12e26d-2b0c-83e8-bcda-be3703092988

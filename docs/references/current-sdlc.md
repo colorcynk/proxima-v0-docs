@@ -3,8 +3,10 @@ type: Reference
 title: 現在の SDLC（planning-session / implementation-session）
 description: 2026-12-05 時点の、Claude Code のスキルとサブエージェントによる開発ワークフローの要約。本ツールが出発点とするもの。
 tags: [reference, sdlc]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-05T01:35:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 stale_after: 2027-03-05
 sources:
   - id: planning-skill

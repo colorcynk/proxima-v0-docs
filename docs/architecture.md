@@ -3,8 +3,10 @@ type: Architecture Overview
 title: Proxima アーキテクチャ概要
 description: Julia の常駐コア（実行層・ワークフロー層・進化層）と差し替え可能なクライアントからなる全体構成と、10の設計原則。
 tags: [architecture]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-06T00:00:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: design-session
     resource: このリポジトリで行った設計検討の Claude Code セッション（2026-12-05）

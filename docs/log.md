@@ -1,6 +1,7 @@
 # 更新履歴
 
 ## 2026-12-06
+* **Verify**: [ビジョン](vision.md)、[アーキテクチャ概要](architecture.md)、[ADR-0001〜0008](adr/)、[参考資料2本](references/) を人間が確認し、`status: stable` に変更。
 * **Update**: [ADR-0005](adr/0005-workflow-as-code.md) を採用に変更。例外を許容せず規則の方を見直す方針を追記。
 * **Add**: [ADR-0008](adr/0008-gate-and-deny-policy-as-harness.md)（承認ゲートと環境での拒否の方針）を追加し、設計原則8とした。
 * **Update**: [アーキテクチャ](architecture.md) の原則6に出典を追記して採用に変更。[ADR-0001](adr/0001-ui-core-separation.md) に子プロセス方式を選ぶ理由とセッション ID の件を追記。[ADR-0003](adr/0003-event-log-from-day-one.md) に rewind と完全消去の扱いを追記。

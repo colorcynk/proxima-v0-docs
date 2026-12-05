@@ -3,8 +3,10 @@ type: Architecture Decision Record
 title: "ADR-0005: ワークフローの規則をプロンプトではなくコードで保証する"
 description: 現在の SDLC がプロンプトで守らせている状態遷移や不変条件を Julia の状態遷移として実装し、LLM には判断だけを任せる。
 tags: [adr, workflow, verification]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-06T00:00:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: design-session
     resource: このリポジトリで行った設計検討の Claude Code セッション（2026-12-05）

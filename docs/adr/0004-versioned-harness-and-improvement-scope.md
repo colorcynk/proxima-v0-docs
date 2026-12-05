@@ -3,8 +3,10 @@ type: Architecture Decision Record
 title: "ADR-0004: ハーネスを版管理されたデータとし、改善ループが変えてよい範囲をそこに限定する"
 description: ワークフロー・エージェント・スキル・ルール・検証設定を版付きのデータとして扱い、自己改善ループが変えてよいのはこのデータだけとする。Julia のコードは通常の SDLC を通して変える。
 tags: [adr, harness, evolution, safety]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-06T00:00:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: design-session
     resource: このリポジトリで行った設計検討の Claude Code セッション（2026-12-05）

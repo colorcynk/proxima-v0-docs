@@ -3,8 +3,10 @@ type: Architecture Decision Record
 title: "ADR-0007: 既存の Claude Code の記録と Plan ファイルを、出所のラベル付きで取り込む"
 description: 本ツールが育つまでの間も、既存の開発記録を学習材料として取り込む。ただし ADR-0006 の信頼度の段階を付け、新ツールで記録したデータより一段低く扱う。
 tags: [adr, evolution, data, provenance]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-05T01:35:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: design-session
     resource: このリポジトリで行った設計検討の Claude Code セッション（2026-12-05）

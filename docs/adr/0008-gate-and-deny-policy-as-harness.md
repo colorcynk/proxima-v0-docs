@@ -3,8 +3,10 @@ type: Architecture Decision Record
 title: "ADR-0008: 承認ゲートと環境での拒否の方針をハーネスの一部として扱う"
 description: 作業の制御を「環境で拒否」「人間の承認ゲート」「記録と事後通知」の3区分に分け、その方針をハーネスのデータとして調整できるようにする。環境での拒否ルールの変更を反映できるのは人間だけとする。
 tags: [adr, harness, safety, human-gate]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-06T00:00:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: design-session
     resource: このリポジトリで行った設計検討の Claude Code セッション（2026-12-05〜06）

@@ -3,8 +3,10 @@ type: Vision
 title: Proxima ビジョン
 description: 自分用の「自己改善する開発システム」の中核となる CLI エージェントツールの目的・前提・成功の姿・非目標。
 tags: [vision]
-status: draft
+status: stable
 generated: { by: claude-code/claude-opus-5-5, at: 2026-12-05T01:35:00+09:00 }
+verified:
+  - { by: human:user, at: 2026-12-06T08:14:04+09:00 }
 sources:
   - id: design-session
     resource: このリポジトリで行った設計検討の Claude Code セッション（2026-12-05）
